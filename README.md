@@ -13,7 +13,7 @@ Develop a Modbus device using an Arduino Uno or Nano and a MAX6675 (KType) or MA
 韌體採非商業用途授權：允許免費使用；但禁止用於營利、販售或商業行為，除非獲得授權。
 The firmware is licensed for non-commercial use: free use is permitted, but use for profit, sale, or commercial activities is prohibited unless authorized.
 
-版免責聲明
+免責聲明
 【重要安全警告與免責聲明】
 本韌體（以下簡稱「本軟體」）係以「現狀（AS IS）」免費提供，不附帶任何明示或暗示之保證，包括但不限於適銷性、特定用途適用性及無侵權之保證。
 1. 物理與火災風險警告
