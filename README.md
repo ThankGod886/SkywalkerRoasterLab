@@ -9,6 +9,10 @@ This is the firmware I designed, enabling the Skywalker Roaster to connect to Ar
 Develop a Modbus device using an Arduino Uno or Nano and a MAX6675 (KType) or MAX31865 (RTD). Connect it to a computer via USB to add a second temperature probe to the Skywalker. In Artisan, simply add an extra device to use it. The original ESP32 S3 controller can run simultaneously without any changes.
 ![image](https://github.com/ThankGod886/SkywalkerRoasterLab/blob/main/modbusmax6675_1.jpg)
 ![image](https://github.com/ThankGod886/SkywalkerRoasterLab/blob/main/modbusmax6675_2.jpg)
+
+韌體採非商業用途授權：允許免費使用；但禁止用於營利、販售或商業行為，除非獲得授權。
+The firmware is licensed for non-commercial use: free use is permitted, but use for profit, sale, or commercial activities is prohibited unless authorized.
+
 Volunteer Efforts & Legal Disclaimer 
 This codebase and firmware are volunteer efforts provided "AS IS", without warranty of any kind, express or implied. Please understand that you are using this software entirely at your own risk. 
 The developer assumes no legal liability or responsibility for any direct, indirect, special, incidental, or consequential damages (including but not limited to hardware damage, property damage, data loss, or personal injury) resulting from the use, inability to use, or modification of this firmware. 
