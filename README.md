@@ -1,8 +1,6 @@
 # SkywalkerRoasterLab
 Ⅰ<br>
-這是我設計的韌體程式，讓 Skywalker Roaster 能夠使用USB線連接到 Artisan 和 無線藍芽連接到HiBean。它使用 ESP32 S3 N16R8 作為控制器。<br>
-This is the firmware I designed, enabling the Skywalker Roaster to connect to Artisan via USB and to HiBean via Bluetooth. It utilizes an ESP32 S3 N16R8 as the controller.<br>
-![image](https://github.com/ThankGod886/SkywalkerRoasterLab/blob/main/esp32s3devkitc1.jpg)<br>
+
 ⅠⅠ<br>
 ![image](https://github.com/ThankGod886/SkywalkerRoasterLab/blob/main/Artisan_Ble_Bride_Mode.jpg)<br>
 ⅠⅠⅠ<br>
