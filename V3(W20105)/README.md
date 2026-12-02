@@ -1,6 +1,7 @@
 ![image](https://github.com/ThankGod886/SkywalkerRoasterLab/blob/main/V3(W20105)/esp32s3devkitc1.jpg)<br>
 ![image](https://github.com/ThankGod886/SkywalkerRoasterLab/blob/main/V3(W20105)/esp32s3devkitc2.jpg)<br>
-韌體採非商業用途授權：允許免費使用；但禁止用於營利、販售或商業行為，除非獲得授權。 The firmware is licensed for non-commercial use: free use is permitted, but use for profit, sale, or commercial activities is prohibited unless authorized.
+韌體採非商業用途授權：允許個人免費使用；但禁止用於營利、販售或商業行為，除非獲得授權。
+The firmware is licensed for non-commercial use: free personal use is permitted, but use for profit, sale, or commercial activities is prohibited unless authorized.
 
 免責聲明 【重要安全警告與免責聲明】 本韌體（以下簡稱「本軟體」）係以「現狀（AS IS）」免費提供，不附帶任何明示或暗示之保證，包括但不限於適銷性、特定用途適用性及無侵權之保證。
 
