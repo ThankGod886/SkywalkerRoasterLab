@@ -1,7 +1,7 @@
-Skywalker V1 ABW3in1.bin 3合1控制器
-使用Esp32 S3 N16R8 開發板
-功能
-1.可以有線連接Artisan，也可以使用ble橋接。
+Skywalker V1 ABW3in1.bin 3合1控制器<br>
+使用Esp32 S3 N16R8 開發板<br>
+功能<br>
+1.可以有線連接Artisan，也可以使用ble橋接。<br>
 2.可以連接HiBean，有支援PID設定，可以設定PID最大火力。
 3.可以使用我設計的Web烘焙APP。
 Web App的好處支援廣泛都可使用，你可以使用手機、平板、電腦，系統可用Android、iOS、MacOS Windows、Linux桌面系統等。
